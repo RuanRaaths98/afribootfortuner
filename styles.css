@@ -680,8 +680,11 @@ h1 {
 }
 
 .featured-product .product-plate img {
-  aspect-ratio: 1.48;
+  aspect-ratio: 1.55;
   height: auto;
+  object-fit: cover;
+  object-position: center 64%;
+  background: #fff;
 }
 
 .product-card h3 {
